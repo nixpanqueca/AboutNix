@@ -1,3 +1,11 @@
+## **Decmber update**
+
+### formato do changelog decidido
+ o changelog agora mostrara as alteracoes de todos os meses, ao inves de ser limpo a cada update.
+
+### Mudancas no clippy
+ Clippy agora fica flutuando no site, no lugar de ter uma janela propria. O bug relacionado com o balao de texto dele ficar fora de lugar foi resolvido.
+
 ## **November update**
 
 ### adicionada [esta pagina de changelog](https://nyannix.is-a.dev/changelog.html)  

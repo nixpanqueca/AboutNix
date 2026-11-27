@@ -11,7 +11,7 @@
         <link rel="icon" href="./assets/favicon.png" type="image/png">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-        <script src="./js/main.js"></script>
+        <script src="./js/clippy.js"></script>
     </head>
     <style>
         .window {
@@ -68,8 +68,8 @@
         }
         .clippy-balloon {
             position: fixed;
-            bottom: 220px;
-            right: 225px;
+            bottom: 125px;
+            right: 150px;
             width: 175px;
             z-index: 9999;
             margin: 0;
@@ -550,7 +550,7 @@
                             Arte do icone do site: <a href="https://www.youtube.com/@tomjrXXDD">tomjrXXDD</a>
                         </h5>
                         <p style="margin-left: 20px;">
-                           Este e o <span class="rainbow">November update</span> do site. <u class="rainbow"><a class="rainbow" href="changelog.html">Clique aqui</a></u> para ver o changelog desta versao.
+                           Este e o <span class="rainbow">December update</span> do site. <u class="rainbow"><a class="rainbow" href="changelog.html">Clique aqui</a></u> para ver o changelog desta versao.
                         </p>
                         <div class="innerlines">
                             <a href="./youreanidiot/index.html">Don't click me!</a>
@@ -559,19 +559,11 @@
                 </div>
             </div>
         </div>
-        <div class="clippy-balloon is-top is-left hidden" id="clippy-balloon" role="tooltip">
-            <p id="clippy-text">Meow</p>
-        </div>
-        <div class="window glass active clippy-widget" id="clippy" style="--w7-w-bg: #ffffff40;"> <!-- "clippy" surface cat actually -->
-            <div class="title-bar">
-                <div class="title-bar-text">Clippy</div>
-                <div class="title-bar-controls">
-                    <button aria-label="Close" onclick="location.href='https://youtu.be/5PmjjOwZTcw?si=AXVAkjI5pAlZU02v&t=24'"></button>
-                </div>
+        <div class="clippy-widget" id="clippy" style="--w7-w-bg: #ffffff40;"> <!-- "clippy" na verdade o surface cat -->
+            <div class="clippy-balloon is-top is-left hidden" id="clippy-balloon" role="tooltip">
+                <p id="clippy-text">Meow</p>
             </div>
-            <div class="window-body has-space" onclick="clippy();">
-                <img src="./assets/clippy.png" alt="Clippy cat edition" title="Haiii -w-">
-            </div>
+            <img src="./assets/clippy.png" alt="Clippy cat edition" onclick="clippy();" title="Haiii -w-">
         </div>
         <script>
             const username = 'nixpanqueca';
@@ -674,15 +666,7 @@
                 }
             });
 
-            function clippy() {
-                const balloon = document.getElementById("clippy-balloon");
-
-                if (balloon.style.display === "none") {
-                    balloon.style.display = "block";
-                } else {
-                    balloon.style.display = "none";
-                }
-            }
+            // Funcao do Clippy movida para um arquivo.js global proprio
         </script> 
     </body>
 </html>
