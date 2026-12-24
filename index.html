@@ -13,6 +13,28 @@
         <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
         <script src="./js/clippy.js"></script>
     </head>
+    <!-- Christmas -->
+    <style>
+        .neve-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 9999;
+        }
+        .floco {
+            position: absolute;
+            top: -20px;
+            color: #fff;
+            user-select: none;
+            animation: cair linear infinite;
+        }
+        @keyframes cair {
+            to {
+            transform: translateY(110vh) translateX(40px);
+            }
+        }
+    </style>
     <style>
         .window {
             margin-bottom: 45px;
@@ -221,6 +243,10 @@
             display: none;
         }
 
+        #clippy-text {
+            padding: 0%;
+        }
+
         @keyframes rgbText {
             0%   { color: #ff3636; }
             33%  { color: #48ff48; }
@@ -230,12 +256,13 @@
     </style>
     <body>
         <audio autoplay loop id="background-music">
-            <source src="./assets/888042_The-Angel-A-Story-in-15-Pa.mp3" type="audio/mp3">
+            <source src="./assets/1514566_Creo---Marine-Snow.mp3" type="audio/mp3">
         </audio>
         <audio loop id="background-EG">
             <source src="./assets/EasterEGGsong.mp3" type="audio/mp3">
         </audio>
         <div class="desktop">
+            <div class="neve-container" id="neve"></div>
             <div class="master">
                 <div class="row1">
                     <div>
@@ -319,7 +346,7 @@
                                 </div>
                             </div>
                             <div class="window-body has-space black-link">
-                                <img id="nixcat-img" width="408" height="408" alt="Nix" style="cursor: pointer;" src="./assets/image.png">
+                                <img id="nixcat-img" width="408" height="408" alt="Nix" style="cursor: pointer;" src="./assets/imagechristmas.png">
                             </div>
                         </div>
                     </div>
@@ -338,9 +365,9 @@
                     </div>
                     <div class="window-body has-space black-link">
                         <div style="display: flex; flex-direction: row; margin-left: 4px; margin-top: 4px;">
-                            <img width="50" id="player-currentplaying-image" src="./assets/TheAngel.jpg">
+                            <img width="50" id="player-currentplaying-image" src="./assets/marinesnow.webp">
                             <h3 style="margin-left: 15px;" id="player-currentplaying-text">
-                                The Angel
+                                Marine Snow
                             </h3>
                         </div>
                         <div style="margin-top: 10px; margin-bottom: 5px;">
@@ -370,16 +397,16 @@
                                         Ele usa C++ e varios utilitarios do sistema e do Android para fazer isso da forma mais facil possivel
                                     </p>
                                     <div role="progressbar" class="animate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90" style="max-width: 95%; ">
-                                        <div style="width: 90% "></div>
+                                        <div style="width: 91% "></div>
                                     </div>
                                     <p></p>
                                     <a href="https://github.com/nixpanqueca/zip2IMG"><button style="margin-bottom: 10px;">Ver no Github</button></a>     
                                     <span class="technology cpp"></span>
-                                    <span class="text">C++ (28.6%)</span>
+                                    <span class="text">C++ (29.6%)</span>
                                     <span class="technology makefile"></span>
                                     <span class="text">Makefile (26.7%)</span>
                                     <span class="technology c"></span>
-                                    <span class="text">C (25.8%) <br></span>
+                                    <span class="text">C (25.9%) <br></span>
                                     <span class="technology cmake"></span>
                                     <span class="text">CMake (17.8%)</span>
                                     <p></p>
@@ -412,18 +439,18 @@
                                     <h3>Quartz kernel</h3>
                                     <h4>kernel em C muito inspirado pelo Macintosh System Software</h4>
                                     <div role="progressbar" class="animate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="1" style="max-width: 95%; ">
-                                        <div style="width: 1% "></div>
+                                        <div style="width: 0.7% "></div>
                                     </div>
                                     <p></p>
                                     <a href="https://github.com/nixpanqueca/quartz"><button style="margin-bottom: 10px;">Ver no Github</button></a>
                                     <span class="technology c"></span>
-                                    <span class="text">C (91.5%)</span>
+                                    <span class="text">C (94.2%)</span>
                                     <span class="technology makefile"></span>
-                                    <span class="text">Makefile (3.4%)</span>
+                                    <span class="text">Makefile (1.6%)</span>
                                     <span class="technology assembly"></span>
-                                    <span class="text">Assembly (2.2%)<br></span>
+                                    <span class="text">Assembly (1.4%)<br></span>
                                     <span class="technology other"></span>
-                                    <span class="text">Other (2.9%)</span>
+                                    <span class="text">Other (2.8%)</span>
                                     <p></p>
                                 </ul>
                                 <ul class="tree-view has-container" id="VICE">
@@ -447,16 +474,16 @@
                                         Essa e a versao que vai para o Vercel e que junta a versao atual do site e a versao legacy
                                     </p>
                                     <div role="progressbar" class="animate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="max-width: 95%; ">
-                                        <div style="width: 50% "></div>
+                                        <div style="width: 51% "></div>
                                     </div>
                                     <p></p>
                                     <a href="https://github.com/nixxlte/AboutNix"><button style="margin-bottom: 10px;">Ver no Github</button></a>
                                     <span class="technology html"></span>
-                                    <span class="text">HTML (84.8%)</span>
+                                    <span class="text">HTML (86.6%)</span>
                                     <span class="technology css"></span>
-                                    <span class="text">CSS (8.9%)</span>
+                                    <span class="text">CSS (7.7%)</span>
                                     <span class="technology js"></span>
-                                    <span class="text">JavaScript (6.3%)</span>
+                                    <span class="text">JavaScript (5.7%)</span>
                                 </ul>
                             </fieldset>
                         </div>
@@ -523,7 +550,7 @@
                         </div>
                     </div>
                     <div class="status-bar">
-                        <p class="status-bar-field">Total projects: 31</p>
+                        <p class="status-bar-field">Total projects: 36</p>
                         <p class="status-bar-field">Commits this year: <span id="Commits"></span></p>
                         <p class="status-bar-field">Useful projects: 3</p>
                         <p class="status-bar-field">People helping me: 3</p>
@@ -545,7 +572,7 @@
                             <div class="text" id="about-txt"></div>
                         </ul>
                         <h5 style="margin-left: 20px;">
-                            Musica que toca no Website: The Angel (A Story in 15 Parts) de "Cacola"
+                            Musica que toca no Website: The Angel (A Story in 15 Parts) de "Cacola" (Marine Snow do Creo no natal)
                             <br>
                             Arte do icone do site: <a href="https://www.youtube.com/@tomjrXXDD">tomjrXXDD</a>
                         </h5>
@@ -561,7 +588,7 @@
         </div>
         <div class="clippy-widget" id="clippy" style="--w7-w-bg: #ffffff40;"> <!-- "clippy" na verdade o surface cat -->
             <div class="clippy-balloon is-top is-left hidden" id="clippy-balloon" role="tooltip">
-                <p id="clippy-text">Meow</p>
+                <p id="clippy-text">Meow meow eu ganhei um gorro x3</p>
             </div>
             <img src="./assets/clippy.png" alt="Clippy cat edition" onclick="clippy();" title="Haiii -w-">
         </div>
@@ -611,14 +638,14 @@
                 if (audio.paused) {
                     if (times < 20) {
                         audio.play(); 
-                        document.getElementById("player-currentplaying-text").textContent = "The Angel";
+                        document.getElementById("player-currentplaying-text").textContent = "Marine Snow";
                     }
                     if (times >= 20) {
                         EGaudio.play(); audio.pause(); 
                         document.getElementById("player-currentplaying-text").textContent = "Never Gonna Give You Up";}
                     btnPlay.textContent = "| | Pause";
                 } else {
-                    if (times < 20) {audio.pause(); document.getElementById("player-currentplaying-text").textContent = "The Angel";}
+                    if (times < 20) {audio.pause(); document.getElementById("player-currentplaying-text").textContent = "Marine Snow";}
                     if (times >= 20) {EGaudio.pause(); document.getElementById("player-currentplaying-text").textContent = "Never Gonna Give You Up";}
                     btnPlay.textContent = "▶ Play";
                 }
@@ -628,8 +655,8 @@
                 EGaudio.pause();
                 times = 0;
                 audio.play();
-                document.getElementById("player-currentplaying-text").textContent = "The Angel";
-                document.getElementById("player-currentplaying-image").src = "./assets/TheAngel.jpg";
+                document.getElementById("player-currentplaying-text").textContent = "Marine Snow";
+                document.getElementById("player-currentplaying-image").src = "./assets/marinesnow.webp";
                 btnPlay.textContent = "| | Pause";
             }
             function nextsong() {
@@ -668,5 +695,20 @@
 
             // Funcao do Clippy movida para um arquivo.js global proprio
         </script> 
+        <!-- Christmas -->
+        <script>
+            const container = document.getElementById("neve");
+            for (let i = 0; i < 40; i++) {
+                const floco = document.createElement("span");
+                floco.className = "floco";
+                floco.textContent = "❄";
+                floco.style.left = Math.random() * 100 + "vw";
+                floco.style.fontSize = (10 + Math.random() * 14) + "px";
+                floco.style.opacity = (0.3 + Math.random() * 0.7).toFixed(2);
+                floco.style.animationDuration = (5 + Math.random() * 7) + "s";
+                floco.style.animationDelay = (-Math.random() * 10) + "s";
+                container.appendChild(floco);
+            }
+        </script>
     </body>
 </html>
